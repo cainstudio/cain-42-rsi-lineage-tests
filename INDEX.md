@@ -7,7 +7,7 @@ Newest first. Each row links to a bundle folder with its signed `MANIFEST`, `MER
 | [`sml-superorganism-loop-2026-11-30`](bundles/sml-superorganism-loop-2026-11-30/) | OMEGA-000001339 | 2026-12-01 01:10 | yes | SUPERORGANISM_LOOP_SUPPORTED |
 | [`sml-2-superorganism-loop-efficiency-2026-12-01`](bundles/sml-2-superorganism-loop-efficiency-2026-12-01/) | OMEGA-000001561 | 2026-12-01 16:01 | yes | SUPERORGANISM_LOOP_EFFICIENCY_AND_DEPTH_SUPPORTED |
 | [`rca1-root-cause-2026-12-01`](bundles/rca1-root-cause-2026-12-01/) | OMEGA-000001572 | 2026-12-01 16:15 | yes | PLATEAU_DIAGNOSED |
-| [`rca-rsi-failure-2026-12-01`](bundles/rca-rsi-failure-2026-12-01/) | OMEGA-000001560 | 2026-12-01 16:01 | yes | — |
+| [`rca-rsi-failure-2026-12-01`](bundles/rca-rsi-failure-2026-12-01/) | OMEGA-000002093 (replaces 1560) | 2026-12-08 | yes | — |
 | [`pwr-block-budget-2026-11-30`](bundles/pwr-block-budget-2026-11-30/) | OMEGA-000001069 | 2026-11-30 18:08 | yes | BLOCK_BUDGET_MAPPED |
 | [`model-rsi-1b-real-llm-discovery-2026-12-01`](bundles/model-rsi-1b-real-llm-discovery-2026-12-01/) | OMEGA-000001568 | 2026-12-01 16:10 | yes | MODEL_ASSISTED_MECHANISM_DISCOVERY_SUPPORTED |
 | [`model-rsi-1-real-llm-discovery-2026-12-01`](bundles/model-rsi-1-real-llm-discovery-2026-12-01/) | OMEGA-000001567 | 2026-12-01 16:08 | yes | PARTIAL |

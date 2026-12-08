@@ -28,10 +28,10 @@
  },
  {
   "bundle": "rca-rsi-failure-2026-12-01",
-  "seal": "OMEGA-000001560",
+  "seal": "OMEGA-000002093",
   "verdict": "ALLOWED",
-  "sealed_at": "2026-12-01T16:01:04Z",
-  "sealed_merkle_root": "e777036987c2f1c9ccde615765febe0350904ec038590614863adb5686d51629",
+  "sealed_at": "2026-12-08T05:17:17Z",
+  "sealed_merkle_root": "manifest-sha256:d7c82585dc535d573608664675bb16995f9d50f9f66e7a8613e161206e81c317",
   "root_matches": true,
   "study_verdict": null
  },
